@@ -6,7 +6,11 @@ spring:
   jpa:
     open-in-view: false
     hibernate:
-      ddl-auto: none
+      # none: 동작 없음
+      # validate: 엔티티 클래스와 테이블을 비교해 안 맞으면 기동 실패
+      # update: 엔티티에 맞게 테이블 변경(컬럼 추가 등). 삭제는 하지 않음
+      # create, create-drop: 테이블 드랍 후 재생성
+      ddl-auto: validate
 
 server:
   port: 8080
